@@ -86,7 +86,7 @@ class ExampleBlock extends Block implements Permutable{
 	 
 
     * @return Permutation[]
-    In this method, when are going to transform (rotate) the ExampleBlock in its own y axis based on its rotation property 
+    In this method, we are going to transform (rotate) the ExampleBlock in its own y axis based on its rotation property 
     In this example, customies:rotation is set based on the player facing direction when the block is placed.
     */
     public function getPermutations(): array {
